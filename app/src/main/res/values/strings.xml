@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Kazi Taita</string>
+    <string name="county_subtitle">Taita Taveta County • Voi • Wundanyi • Mwatate • Taveta</string>
+    <string name="nav_home">Nyumbani</string>
+    <string name="nav_fundi">Natafuta Fundi</string>
+    <string name="nav_kazi">Natafuta Kazi</string>
+    <string name="nav_my_posts">Zangu</string>
+    <string name="btn_natafuta_fundi">NATAFUTA FUNDI</string>
+    <string name="btn_natafuta_fundi_sub">I need a worker • Tafuta fundi wa kazi</string>
+    <string name="btn_natafuta_kazi">NATAFUTA KAZI</string>
+    <string name="btn_natafuta_kazi_sub">I am looking for work • Tangaza ujuzi wako</string>
+    <string name="unlock_phone_cta">LIPA KSH 50 KUONA NAMBA</string>
+    <string name="call_cta">Piga Simu</string>
+    <string name="status_taken">IMESHACHUKULIWA</string>
+    <string name="status_available">INAPATIKANA</string>
+    <string name="offline_banner">Inafanya kazi bila mtandao (Offline).</string>
+    <string name="online_badge">Online</string>
+    <string name="offline_badge">Offline</string>
+</resources>

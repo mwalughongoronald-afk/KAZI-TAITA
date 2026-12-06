@@ -1,0 +1,6 @@
+{
+  "name": "Kazi Taita",
+  "description": "Kazi Taita connects clients who need workers with skilled fundis and workers across Voi, Wundanyi, Mwatate, and Taveta in Taita Taveta County, Kenya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
